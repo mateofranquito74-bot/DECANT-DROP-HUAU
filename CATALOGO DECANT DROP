@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>DECANT DROP</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:black;
+    color:#d4af37;
+}
+
+header{
+    text-align:center;
+    padding:40px;
+    font-size:50px;
+    font-weight:bold;
+    letter-spacing:5px;
+    border-bottom:2px solid #d4af37;
+}
+
+.catalogo{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    padding:40px;
+}
+
+.perfume{
+    border:2px solid #d4af37;
+    border-radius:10px;
+    padding:20px;
+    text-align:center;
+    background:#0a0a0a;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.perfume:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px #d4af37;
+}
+
+.perfume img{
+    width:100%;
+    height:200px;
+    object-fit:contain;
+}
+
+footer{
+    text-align:center;
+    font-size:20px;
+    padding:30px;
+    border-top:2px solid #d4af37;
+}
+</style>
+
+<script>
+function irInstagram(){
+window.open("https://www.instagram.com/decant_drophuau?igsh=MWZmMnJ4aWZjYWJ5dQ%3D%3D&utm_source=qr","_blank");
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+DECANT DROP
+</header>
+
+<section class="catalogo">
+
+<div class="perfume" onclick="irInstagram()">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShjJ_8eIp07HV4jNH9ee5gjEQHk3dSL8J49g&s">
+<h3>One Million</h3>
+</div>
+
+<div class="perfume" onclick="irInstagram()">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx1wiAreYgxYaWMuJeEkHt9kidGODiluQyew&s">
+<h3>Valentino Eau de Toilette</h3>
+</div>
+
+<div class="perfume" onclick="irInstagram()">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvyvlVZ8ryI1Q05tJiSOujfIEljgLZ0VqYWg&s">
+<h3>Armaf Odyssey Mega</h3>
+</div>
+
+<div class="perfume" onclick="irInstagram()">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRoBtTePImogdIrG8rHHdYQ3cMOCYQ-CVKoA&s">
+<h3>Lattafa Khamra</h3>
+</div>
+
+<div class="perfume" onclick="irInstagram()">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR_wkVhenI-OJurteCMj7aw6FQJH-9nlmChw&s">
+<h3>Lattafa Asad Bourbon</h3>
+</div>
+
+<div class="perfume" onclick="irInstagram()">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJszawk7h05vza7-UTRWNjZEUb6dERC6TSHQ&s">
+<h3>Thomas Ray Pour Homme</h3>
+</div>
+
+</section>
+
+<footer>
+ÚNICAMENTE VENTA EN DECANTS<br>
+PEDIDOS EN INSTAGRAM<br>
+DISPONIBLES EN CATÁLOGO EN FECHA ACTUALIZADA
+</footer>
+
+</body>
+</html>
